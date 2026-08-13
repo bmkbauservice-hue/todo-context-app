@@ -1,0 +1,167 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.app {
+  min-height: 100vh;
+  color: #1f2937;
+  background-color: #f3f4f6;
+  transition:
+    color 0.3s,
+    background-color 0.3s;
+}
+
+.app.dark {
+  color: #f9fafb;
+  background-color: #111827;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 32px;
+  color: white;
+  background-color: #2563eb;
+}
+
+.nav h2 {
+  margin: 0;
+}
+
+.nav button {
+  color: #1f2937;
+  background-color: white;
+}
+
+.todo-container {
+  width: min(90%, 700px);
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 16px;
+  background-color: white;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 12%);
+}
+
+.dark .todo-container {
+  background-color: #1f2937;
+}
+
+.todo-container h1 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.add-todo {
+  display: flex;
+  gap: 10px;
+}
+
+.add-todo input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+.add-todo button {
+  color: white;
+  background-color: #2563eb;
+}
+
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 24px 0;
+}
+
+.filter-buttons button {
+  color: #1f2937;
+  background-color: #e5e7eb;
+}
+
+.filter-buttons button.active {
+  color: white;
+  background-color: #2563eb;
+}
+
+.todo-list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  border-radius: 10px;
+  background-color: #f3f4f6;
+}
+
+.dark .todo-item {
+  background-color: #374151;
+}
+
+.todo-item.completed span {
+  color: #6b7280;
+  text-decoration: line-through;
+}
+
+.todo-item button {
+  color: white;
+  background-color: #16a34a;
+}
+
+.todo-item.completed button {
+  background-color: #f59e0b;
+}
+
+.empty-message {
+  text-align: center;
+  color: #6b7280;
+}
+
+@media (max-width: 550px) {
+  .nav {
+    padding: 16px;
+  }
+
+  .todo-container {
+    margin: 25px auto;
+    padding: 20px;
+  }
+
+  .add-todo {
+    flex-direction: column;
+  }
+
+  .filter-buttons {
+    flex-wrap: wrap;
+  }
+}
